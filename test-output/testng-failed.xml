@@ -3,11 +3,11 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="demo.restapi.HttpMethods">
+      <class name="demo.restapi.AuthenticationTest">
         <methods>
-          <include name="deleteCustomer"/>
+          <include name="basicAuth"/>
         </methods>
-      </class> <!-- demo.restapi.HttpMethods -->
+      </class> <!-- demo.restapi.AuthenticationTest -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->
